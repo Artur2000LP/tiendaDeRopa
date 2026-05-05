@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+build_docx.py
+
+# Documentos y Binarios
+*.docx
+*.pdf
+*.txt
+!README.md
+!trabajo_final_ecomoda.md
+
+# Capturas de pantalla y Previsualizaciones
+web-preview*.png
+landing-preview-ec.png
+ecomoda_estrategia.png
+assets/images/logo-ref.png
+
+# Directorios de renderizado
+docx_render/
+
+# OS
+.DS_Store
+Thumbs.db

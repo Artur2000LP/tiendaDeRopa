@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EcoModa | Moda juvenil para todos los estilos</title>
+    <meta
+      name="description"
+      content="EcoModa, tienda online de moda juvenil para mujer y varón con carrito, catálogo por categorías, promociones y checkout rápido."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,500,0,0"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home">
+    <a class="whatsapp-float" href="https://api.whatsapp.com/send?text=Hola%20EcoModa%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20productos." target="_blank" rel="noreferrer">
+      <span class="material-symbols-rounded">chat</span>
+      <span>WhatsApp</span>
+    </a>
+
+    <div class="utility-bar">
+      <div class="container utility-inner">
+        <div class="utility-brand">ecomoda-tienda</div>
+        <div class="utility-links">
+          <a href="producto.html?id=mujer-look-urbano-chic">Más información</a>
+          <a href="https://api.whatsapp.com/send?text=Hola%20EcoModa%2C%20quiero%20asesor%C3%ADa%20para%20mi%20compra." target="_blank" rel="noreferrer">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Ir al inicio de EcoModa">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 88 88" role="img">
+              <defs>
+                <linearGradient id="brand-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#ff168f"></stop>
+                  <stop offset="100%" stop-color="#4b1b8f"></stop>
+                </linearGradient>
+              </defs>
+              <path d="M11 17h33l10 16 19-16v54H58V35L44 50 32 35H18v10h18l6 10H18v8h29l11-13 9 13H11z" fill="url(#brand-gradient)"></path>
+            </svg>
+          </span>
+          <span class="brand-copy">
+            <strong>EcoModa</strong>
+            <small>Moda para todos los estilos</small>
+          </span>
+        </a>
+
+        <nav class="site-nav site-nav--dropdowns">
+          <a class="is-active" href="index.html">Página principal</a>
+          <details class="nav-dropdown">
+            <summary>Somos</summary>
+            <div class="dropdown-panel">
+              <a href="#mision-vision">Misión</a>
+              <a href="#mision-vision">Visión</a>
+              <a href="#testimonios">Testimonios</a>
+            </div>
+          </details>
+          <details class="nav-dropdown">
+            <summary>Catálogo</summary>
+            <div class="dropdown-panel">
+              <a href="catalogo.html">Ver todo</a>
+              <a href="mujer.html">Mujer</a>
+              <a href="varon.html">Varón</a>
+              <a href="catalogo.html?filter=nueva">Nueva colección</a>
+            </div>
+          </details>
+          <details class="nav-dropdown">
+            <summary>Pagos</summary>
+            <div class="dropdown-panel">
+              <a href="carrito.html">Ver carrito</a>
+              <a href="checkout.html">Checkout</a>
+              <a href="checkout.html">Tarjeta, Yape, Plin</a>
+            </div>
+          </details>
+          <details class="nav-dropdown">
+            <summary>Redes Sociales</summary>
+            <div class="dropdown-panel">
+              <a href="https://www.instagram.com/ecomoda002026?igsh=MTF3cXEzZW5mZzd5Zg==" target="_blank" rel="noreferrer">Instagram</a>
+              <a href="https://www.tiktok.com/@ecomoda.s.a3?_r=1&_t=ZS-962W3ffbQVZ" target="_blank" rel="noreferrer">TikTok</a>
+              <a href="https://www.facebook.com/share/17MFQhwWG9/" target="_blank" rel="noreferrer">Facebook</a>
+            </div>
+          </details>
+          <a href="carrito.html" class="cart-link">
+            <span class="material-symbols-rounded">shopping_bag</span>
+            <span>Carrito</span>
+            <span class="cart-counter js-cart-count">0</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-section" id="inicio">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="material-symbols-rounded">auto_awesome</span>
+              Nueva temporada
+            </p>
+            <h1>Moda juvenil para todos los estilos</h1>
+            <p class="hero-text">
+              Descubre prendas modernas para varón y mujer. Compra fácil, rápido y seguro desde nuestra tienda online.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="catalogo.html">
+                <span class="material-symbols-rounded">shopping_bag</span>
+                Comprar ahora
+              </a>
+              <a class="btn btn-secondary" href="catalogo.html">
+                <span class="material-symbols-rounded">view_cozy</span>
+                Ver colección
+              </a>
+            </div>
+
+            <div class="hero-badges">
+              <article class="mini-stat">
+                <strong>20+</strong>
+                <span>Prendas destacadas</span>
+              </article>
+              <article class="mini-stat">
+                <strong>4</strong>
+                <span>Métodos de pago</span>
+              </article>
+              <article class="mini-stat">
+                <strong>24h</strong>
+                <span>Respuesta por WhatsApp</span>
+              </article>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-card hero-card-main">
+              <img src="assets/images/mujer-7.png" alt="Modelo juvenil mujer de EcoModa" />
+            </div>
+            <div class="hero-card hero-card-side">
+              <img src="assets/images/varon-5.png" alt="Modelo juvenil varón de EcoModa" />
+            </div>
+            <div class="hero-offer">
+              <span class="material-symbols-rounded">sell</span>
+              <div>
+                <strong>10% OFF</strong>
+                <p>Primera compra con el código ECOMODA10</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-tabs">
+        <div class="container">
+          <div class="icon-tabs" aria-label="Pestañas rápidas de EcoModa">
+            <a class="icon-tab" href="mujer.html">
+              <span class="material-symbols-rounded">checkroom</span>
+              <span>Mujer</span>
+            </a>
+            <a class="icon-tab" href="varon.html">
+              <span class="material-symbols-rounded">styler</span>
+              <span>Varón</span>
+            </a>
+            <a class="icon-tab" href="catalogo.html?filter=nueva">
+              <span class="material-symbols-rounded">local_fire_department</span>
+              <span>Nueva colección</span>
+            </a>
+            <a class="icon-tab" href="checkout.html">
+              <span class="material-symbols-rounded">credit_card</span>
+              <span>Pasarela de pagos</span>
+            </a>
+            <a class="icon-tab" href="https://www.instagram.com/ecomoda002026?igsh=MTF3cXEzZW5mZzd5Zg==" target="_blank" rel="noreferrer">
+              <span class="material-symbols-rounded">photo_camera</span>
+              <span>Instagram</span>
+            </a>
+            <a class="icon-tab" href="https://www.tiktok.com/@ecomoda.s.a3?_r=1&_t=ZS-962W3ffbQVZ" target="_blank" rel="noreferrer">
+              <span class="material-symbols-rounded">music_note</span>
+              <span>TikTok</span>
+            </a>
+            <a class="icon-tab" href="https://www.facebook.com/share/17MFQhwWG9/" target="_blank" rel="noreferrer">
+              <span class="material-symbols-rounded">thumb_up</span>
+              <span>Facebook</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Categorías principales</p>
+            <h2>Explora la tienda por estilo y encuentra tu look ideal.</h2>
+          </div>
+
+          <div class="category-grid">
+            <a class="category-card" href="mujer.html">
+              <img src="assets/images/catalogo-general.png" alt="Categoría de mujer EcoModa" />
+              <div class="category-card__overlay">
+                <span>Mujer</span>
+                <strong>Looks urbanos, casuales y elegantes</strong>
+              </div>
+            </a>
+
+            <a class="category-card" href="varon.html">
+              <img src="assets/images/logo-ec.png" alt="Categoría de varón EcoModa" />
+              <div class="category-card__overlay">
+                <span>Varón</span>
+                <strong>Streetwear, denim y outfits juveniles</strong>
+              </div>
+            </a>
+
+            <a class="category-card" href="catalogo.html?filter=nueva">
+              <img src="assets/images/catalogo-mujer-banner.png" alt="Nueva colección EcoModa" />
+              <div class="category-card__overlay">
+                <span>Nueva colección</span>
+                <strong>Prendas en tendencia para esta temporada</strong>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-soft">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Productos destacados</p>
+            <h2>Selección recomendada para comprar rápido desde la portada.</h2>
+          </div>
+          <div class="product-grid" id="home-featured"></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container promo-banner">
+          <div>
+            <p class="eyebrow">Ofertas y promociones</p>
+            <h2>Envío gratis desde S/220 y atención directa por WhatsApp.</h2>
+            <p>
+              Compra como invitado, revisa costos de envío antes de pagar y elige tarjeta, Yape, Plin o transferencia.
+            </p>
+          </div>
+          <div class="promo-coupons">
+            <article>
+              <strong>ECOMODA10</strong>
+              <span>10% de descuento en tu primera compra</span>
+            </article>
+            <article>
+              <strong>ENVÍO GRATIS</strong>
+              <span>Disponible en pedidos desde S/220</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Beneficios de compra</p>
+            <h2>Una experiencia clara, rápida y segura para impulsar la conversión.</h2>
+          </div>
+
+          <div class="benefits-grid">
+            <article class="info-card">
+              <span class="material-symbols-rounded icon-badge">payments</span>
+              <h3>Pago simplificado</h3>
+              <p>Pasarela visual con tarjeta, Yape, Plin y transferencia para reducir el abandono del carrito.</p>
+            </article>
+            <article class="info-card">
+              <span class="material-symbols-rounded icon-badge">verified_user</span>
+              <h3>Compra segura</h3>
+              <p>Información clara del pedido, validación del cliente y confirmación final en una sola ruta.</p>
+            </article>
+            <article class="info-card">
+              <span class="material-symbols-rounded icon-badge">local_shipping</span>
+              <h3>Costos visibles</h3>
+              <p>Mostramos el costo estimado del envío antes de pagar para facilitar la decisión de compra.</p>
+            </article>
+            <article class="info-card">
+              <span class="material-symbols-rounded icon-badge">support_agent</span>
+              <h3>Soporte inmediato</h3>
+              <p>Botón de WhatsApp para consultas, seguimiento de pedidos y asistencia comercial.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-soft" id="mision-vision">
+        <div class="container mission-grid">
+          <article class="story-card">
+            <p class="eyebrow">Misión</p>
+            <h2>Ofrecer moda juvenil moderna, accesible y fácil de comprar online.</h2>
+            <p>
+              EcoModa busca conectar a los clientes con prendas versátiles para mujer y varón, brindando una experiencia digital visual, rápida y orientada a la conversión.
+            </p>
+          </article>
+          <article class="story-card">
+            <p class="eyebrow">Visión</p>
+            <h2>Ser una tienda online referente en moda juvenil con identidad propia.</h2>
+            <p>
+              Queremos posicionar a EcoModa como una marca reconocida por su catálogo segmentado, diseño atractivo, atención directa y proceso de compra seguro.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Proceso de compra</p>
+            <h2>Un flujo corto y sencillo para vender mejor.</h2>
+          </div>
+
+          <div class="steps-grid">
+            <article class="step-card"><strong>1</strong><span>Producto</span></article>
+            <article class="step-card"><strong>2</strong><span>Agregar al carrito</span></article>
+            <article class="step-card"><strong>3</strong><span>Ver carrito</span></article>
+            <article class="step-card"><strong>4</strong><span>Datos del cliente</span></article>
+            <article class="step-card"><strong>5</strong><span>Método de pago</span></article>
+            <article class="step-card"><strong>6</strong><span>Confirmación</span></article>
+            <article class="step-card"><strong>7</strong><span>Pedido recibido</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-soft" id="testimonios">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Testimonios</p>
+            <h2>Reseñas pensadas para generar confianza y credibilidad.</h2>
+          </div>
+
+          <div class="testimonial-grid">
+            <article class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>"Encontré mi look completo y pude comprar sin complicaciones. La web es clara y rápida."</p>
+              <strong>Camila R.</strong>
+            </article>
+            <article class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>"La categoría de varón está bien organizada y el pago por Yape fue directo. Muy buena experiencia."</p>
+              <strong>Diego M.</strong>
+            </article>
+            <article class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>"Me gustó que el carrito muestre el resumen y que haya botón de WhatsApp para consultar antes de pagar."</p>
+              <strong>Valeria P.</strong>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Contáctanos y síguenos</p>
+            <h2>Estamos listos para ayudarte a elegir tus prendas favoritas.</h2>
+          </div>
+          <div class="contact-grid">
+            <article class="contact-card">
+              <div class="contact-card__media">
+                <img src="assets/images/catalogo-general.png" alt="Referencia visual EcoModa" />
+              </div>
+              <h3>Dirección referencial</h3>
+              <p>Atención online con coordinación por redes sociales y WhatsApp para consultas, reservas y seguimiento de pedidos.</p>
+            </article>
+            <article class="contact-card">
+              <span class="material-symbols-rounded icon-badge">call</span>
+              <h3>Teléfono y WhatsApp</h3>
+              <p>¿Tienes dudas sobre tus prendas o pedidos? Comunícate con EcoModa y recibe atención rápida y personalizada.</p>
+              <a class="btn btn-secondary" href="https://api.whatsapp.com/send?text=Hola%20EcoModa%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20prendas." target="_blank" rel="noreferrer">Escribir ahora</a>
+            </article>
+            <article class="contact-card">
+              <h3>Encuéntranos en redes sociales</h3>
+              <div class="social-links social-links--large">
+                <a href="https://www.instagram.com/ecomoda002026?igsh=MTF3cXEzZW5mZzd5Zg==" target="_blank" rel="noreferrer" aria-label="Instagram">
+                  <span class="material-symbols-rounded">photo_camera</span>
+                </a>
+                <a href="https://www.tiktok.com/@ecomoda.s.a3?_r=1&_t=ZS-962W3ffbQVZ" target="_blank" rel="noreferrer" aria-label="TikTok">
+                  <span class="material-symbols-rounded">music_note</span>
+                </a>
+                <a href="https://www.facebook.com/share/17MFQhwWG9/" target="_blank" rel="noreferrer" aria-label="Facebook">
+                  <span class="material-symbols-rounded">thumb_up</span>
+                </a>
+                <a href="https://api.whatsapp.com/send?text=Hola%20EcoModa%2C%20quiero%20asesor%C3%ADa%20de%20compra." target="_blank" rel="noreferrer" aria-label="WhatsApp">
+                  <span class="material-symbols-rounded">chat</span>
+                </a>
+              </div>
+              <p>Escríbenos por WhatsApp, visita nuestras redes o comparte nuestras nuevas colecciones para atraer más clientes a la tienda.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand brand-footer" href="index.html">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 88 88" role="img">
+                <defs>
+                  <linearGradient id="brand-gradient-footer" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#ff168f"></stop>
+                    <stop offset="100%" stop-color="#4b1b8f"></stop>
+                  </linearGradient>
+                </defs>
+                <path d="M11 17h33l10 16 19-16v54H58V35L44 50 32 35H18v10h18l6 10H18v8h29l11-13 9 13H11z" fill="url(#brand-gradient-footer)"></path>
+              </svg>
+            </span>
+            <span class="brand-copy">
+              <strong>EcoModa</strong>
+              <small>Moda para todos los estilos</small>
+            </span>
+          </a>
+          <p class="footer-text">
+            Tienda online de moda juvenil con catálogo segmentado, carrito de compras y proceso de pago optimizado.
+          </p>
+        </div>
+
+        <div>
+          <h3>Enlaces</h3>
+          <ul class="footer-links">
+            <li><a href="catalogo.html">Ver catálogo</a></li>
+            <li><a href="mujer.html">Colección mujer</a></li>
+            <li><a href="varon.html">Colección varón</a></li>
+            <li><a href="checkout.html">Finalizar compra</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Redes sociales</h3>
+          <div class="social-links">
+            <a href="https://www.instagram.com/ecomoda002026?igsh=MTF3cXEzZW5mZzd5Zg==" target="_blank" rel="noreferrer" aria-label="Instagram">
+              <span class="material-symbols-rounded">photo_camera</span>
+            </a>
+            <a href="https://www.tiktok.com/@ecomoda.s.a3?_r=1&_t=ZS-962W3ffbQVZ" target="_blank" rel="noreferrer" aria-label="TikTok">
+              <span class="material-symbols-rounded">music_note</span>
+            </a>
+            <a href="https://www.facebook.com/share/17MFQhwWG9/" target="_blank" rel="noreferrer" aria-label="Facebook">
+              <span class="material-symbols-rounded">thumb_up</span>
+            </a>
+          </div>
+          <p class="footer-text">Compra online, descubre nuevas tendencias y conecta con EcoModa.</p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span class="js-current-year"></span> EcoModa</span>
+        <span>Sitio web académico para e-commerce</span>
+      </div>
+    </footer>
+
+    <script src="products.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
